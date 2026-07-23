@@ -1,0 +1,70 @@
+
+============================================================
+REGIONAL OFFICE: Mumbai
+============================================================
+
+Month,Day,Occasion
+January,26,Republic Day
+February,19,Chhatrapati Shivaji Maharaj Jayanti
+February,21,Mahashivaratri
+March,6,Id-ul-Zuha * Id-ul-Aza * Id-uz-Zuha * Bakri-Id
+March,10,Holi- 2nd day (Dhuleti) * Dhulandi
+March,26,Gudi Padwa * Cheti Chand * First Navratra * Telugu New Years's Day
+April,2,Shree Ram Navami
+April,5,Muharram * Last Day of Muharram * Dr. Babu Jagjivan Ram Birthday
+April,6,Mahavir Jayantee (Janma Kalyanaka)
+April,13,Good Friday * Baisakhi
+April,14,Tamil New Year's Day *  Bohag Bihu * Birthday of Dr. B.R. Ambedkar *  Bengali New Year's Day * Vishu
+May,1,May Day * Maharashtra Day
+May,7,Buddha Purnima
+June,5,Id-e-Milad * Milad-un-Nabi ( Prophet Mohammed's Birthday) * Fateh-Duaz-Daham
+August,15,Independence Day
+August,21,Parsi New Year's Day (Shahenshahi)
+August,22,Vinayaka Chathurthi *  Ganesh Chaturthi  * Ganesh Pujai * Samvantsari
+October,2,Mahatma Gandhi Jayanti
+October,26,Dussehra * Vijaya Dashami
+November,14,Naraka Chaturdashi * Diwali Amavasya (Laxmipujan) * Deepavali * Kali Puja
+November,16,Diwali (Bali Pratipada) / Bhaubeej * Diwali New Year's Day * Balipadyami
+November,30,Guru Nanak's Birthday * Parswanath's Rathajatra
+December,17,Ramzan Id (Id-ul-Fitra) (Shawal-1) * Khutub-e-Ramzan
+December,25,Christmas
+
+--- ANALYSIS ---
+Total Holidays: 24
+Month with Highest Holidays: April
+Number of Long Weekends: 11
+Longest Stretch of Holidays: 4 days
+
+============================================================
+REGIONAL OFFICE: Srinagar
+============================================================
+
+Month,Day,Occasion
+January,26,Republic Day
+February,21,Mahashivaratri
+March,6,Id-ul-Zuha * Id-ul-Aza * Id-uz-Zuha * Bakri-Id
+March,26,Gudi Padwa * Cheti Chand * First Navratra * Telugu New Years's Day
+April,5,Muharram * Last Day of Muharram * Dr. Babu Jagjivan Ram Birthday
+April,13,Good Friday * Baisakhi
+April,14,Tamil New Year's Day *  Bohag Bihu * Birthday of Dr. B.R. Ambedkar *  Bengali New Year's Day * Vishu
+June,5,Id-e-Milad * Milad-un-Nabi ( Prophet Mohammed's Birthday) * Fateh-Duaz-Daham
+June,6,Buddha Purnima
+June,7,Guru Hargobind's Day
+June,8,Friday following Id-i-Milad-ul-Nadi
+July,13,Martyr's Day
+August,15,Independence Day
+October,2,Mahatma Gandhi Jayanti
+October,26,Dussehra * Vijaya Dashami
+November,14,Naraka Chaturdashi * Diwali Amavasya (Laxmipujan) * Deepavali * Kali Puja
+November,30,Guru Nanak's Birthday * Parswanath's Rathajatra
+December,5,Birthday of Late Sher-i-Kashmir Sheikh Mohammad Abdullah
+December,13,Shab-i-Qadr
+December,14,Jamat-ul-Vida
+December,17,Ramzan Id (Id-ul-Fitra) (Shawal-1) * Khutub-e-Ramzan
+December,25,Christmas
+
+--- ANALYSIS ---
+Total Holidays: 22
+Month with Highest Holidays: December
+Number of Long Weekends: 8
+Longest Stretch of Holidays: 6 days
